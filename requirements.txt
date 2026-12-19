@@ -1,0 +1,6 @@
+numpy>=1.26
+pydantic>=2.6
+jsonschema>=4.21
+python-dotenv>=1.0
+pytest>=8.0
+openai>=1.30.0
